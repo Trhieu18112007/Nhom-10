@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>Index Hub | Lạc Hồng Web Projects</title>
+    <style>
+        :root {
+            --primary: #0f172a;
+            --accent: #3b82f6;
+        }
+        body { font-family: sans-serif; background: #f8fafc; padding: 2rem; }
+        
+        /* Cấu trúc Grid chuẩn */
+        .grid-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        
+        /* Thiết kế Card */
+        .card {
+            background: white;
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 4px 6px -1px rgb(0 0 0 / 0.1);
+            position: relative;
+        }
+        
+        .card-img-wrapper {
+            position: relative;
+            overflow: hidden;
+            aspect-ratio: 16/9;
+        }
+        
+        .card img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.4s ease;
+        }
+        
+        /* Nút ẩn hiện khi hover */
+        .btn-detail {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            background: var(--accent);
+            color: white;
+            padding: 10px 20px;
+            border-radius: 6px;
+            text-decoration: none;
+            opacity: 0;
+            transition: opacity 0.3s ease;
+        }
+        
+        /* Hiệu ứng Hover */
+        .card:hover img {
+            transform: scale(1.1); /* Phóng to ảnh nhẹ */
+            filter: brightness(0.6); /* Làm tối nền để nổi bật nút */
+        }
+        
+        .card:hover .btn-detail {
+            opacity: 1; /* Hiện nút */
+        }
+        
+        .card-body { padding: 1.5rem; }
+    </style>
+</head>
+<body>
+    <h1 style="text-align:center;">Danh sách Bài thực hành</h1>
+    <div class="grid-container">
+        <!-- Lặp lại cấu trúc này cho 6 bài -->
+        <article class="card">
+            <div class="card-img-wrapper">
+                <img src="https://via.placeholder.com/600x400" alt="Thumbnail Bài 1">
+                <a href="#bai1" class="btn-detail">Xem chi tiết</a>
+            </div>
+            <div class="card-body">
+                <h3>Bài 1: Index Hub</h3>
+                <p>Tổng hợp 6 bài thực hành từ tuần 1.</p>
+            </div>
+        </article>
+        <!-- Thêm 5 card tương tự -->
+    </div>
+</body>
+</html>

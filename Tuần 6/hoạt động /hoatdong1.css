@@ -1,0 +1,13 @@
+/* Mã nguồn cũ gây lỗi (Flexbox chưa bẻ dòng) */
+.projects-container {
+    display: flex;
+    gap: 20px;
+}
+
+/* Mã nguồn đã sửa: Chuyển sang Grid để tự động Responsive */
+.projects-container {
+    display: grid;
+    /* Tự động tạo cột, mỗi cột tối thiểu 280px, tối đa chiếm phần trống còn lại */
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 20px;
+}

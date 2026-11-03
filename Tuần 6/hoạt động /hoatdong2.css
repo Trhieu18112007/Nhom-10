@@ -1,0 +1,42 @@
+/* =========================================
+   1. VARIABLES & RESET (Hệ thống Design System)
+   ========================================= */
+:root {
+    --primary-color: #0056b3;
+    --text-dark: #333;
+    --bg-light: #f4f4f4;
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+/* =========================================
+   2. UTILITIES (Gộp các class dùng chung)
+   ========================================= */
+/* Gộp các nút bấm thay vì viết riêng cho .btn-hero và .btn-contact */
+.btn {
+    display: inline-block;
+    padding: 10px 20px;
+    background-color: var(--primary-color);
+    color: white;
+    border-radius: 5px;
+    text-decoration: none;
+    transition: opacity 0.3s ease;
+}
+.btn:hover { opacity: 0.8; }
+
+/* =========================================
+   3. LAYOUT: HEADER -> MAIN -> FOOTER
+   ========================================= */
+/* Header */
+.site-header {
+    background: var(--bg-light);
+    padding: 20px;
+}
+
+/* Footer */
+.site-footer {
+    background: var(--text-dark);
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
