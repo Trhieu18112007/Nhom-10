@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<style>
+    /* Reset & Cơ bản */
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    header { background: #0f172a; padding: 1rem 2rem; display: flex; justify-content: space-between; align-items: center; }
+    .logo { color: white; font-weight: bold; font-size: 1.5rem; }
+    
+    /* Ẩn checkbox và nút hamburger trên Desktop */
+    #menu-toggle, .hamburger { display: none; }
+    
+    /* Desktop Menu */
+    nav ul {
+        display: flex;
+        list-style: none;
+        gap: 2rem;
+    }
+    nav a {
+        color: white;
+        text-decoration: none;
+        transition: color 0.3s ease;
+    }
+    nav a:hover { color: #3b82f6; }
+
+    /* Mobile Menu */
+    @media (max-width: 768px) {
+        .hamburger { display: block; color: white; font-size: 1.5rem; cursor: pointer; }
+        
+        nav ul {
+            position: fixed;
+            top: 0; right: -100%; /* Giấu menu sang phải */
+            width: 250px; height: 100vh;
+            background: #1e293b;
+            flex-direction: column;
+            padding: 4rem 2rem;
+            transition: right 0.4s ease-in-out; /* Trượt mượt mà */
+        }
+        
+        /* Checkbox Hack: Khi checkbox được check, thẻ ul liền kề sẽ đổi thuộc tính right về 0 */
+        #menu-toggle:checked ~ nav ul {
+            right: 0;
+        }
+    }
+</style>
+</head>
+<body>
+    <header>
+        <div class="logo">Portfolio</div>
+        
+        <!-- Input bị ẩn đi -->
+        <input type="checkbox" id="menu-toggle">
+        
+        <!-- Nút bấm (Label liên kết với Input) -->
+        <label for="menu-toggle" class="hamburger">☰</label>
+        
+        <nav>
+            <ul>
+                <li><a href="#">Trang chủ</a></li>
+                <li><a href="#">Giới thiệu</a></li>
+                <li><a href="#">Dự án</a></li>
+            </ul>
+        </nav>
+    </header>
+</body>
+</html>

@@ -1,0 +1,29 @@
+<!-- Khai báo CSS ở <head> -->
+<link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+<!-- 5 Thành phần với thời gian trễ tăng dần -->
+<div class="section-projects">
+    <!-- Box 1: Hiện ngay (delay 0), mờ dần từ dưới lên trong 800ms -->
+    <div class="card" data-aos="fade-up" data-aos-duration="800">Dự án 1</div>
+    
+    <!-- Box 2: Đợi 200ms mới hiện, mờ dần từ dưới lên -->
+    <div class="card" data-aos="fade-up" data-aos-duration="800" data-aos-delay="200">Dự án 2</div>
+    
+    <!-- Box 3: Đợi 400ms mới hiện -->
+    <div class="card" data-aos="fade-up" data-aos-duration="800" data-aos-delay="400">Dự án 3</div>
+    
+    <!-- Box 4: Lật 3D (flip-left) -->
+    <div class="card" data-aos="flip-left" data-aos-duration="1000" data-aos-delay="600">Dự án 4</div>
+    
+    <!-- Box 5: Phóng to (zoom-in) -->
+    <div class="card" data-aos="zoom-in" data-aos-duration="1000" data-aos-delay="800">Dự án 5</div>
+</div>
+
+<!-- Khai báo JS ở cuối <body> -->
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+<script>
+  AOS.init({
+      once: true, /* Chỉ chạy animation 1 lần khi cuộn tới */
+      offset: 100 /* Điểm kích hoạt cách rìa dưới màn hình 100px */
+  });
+</script>

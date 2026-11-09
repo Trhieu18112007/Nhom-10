@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<style>
+    /* Kỹ thuật Sticky Footer */
+    body {
+        margin: 0;
+        display: flex;
+        flex-direction: column;
+        min-height: 100vh; /* Body chiếm tối thiểu 100% chiều cao màn hình */
+    }
+    
+    main {
+        flex: 1; /* Main sẽ tự động giãn ra chiếm hết không gian trống còn lại */
+        padding: 20px;
+    }
+    
+    /* Layout 3 cột cho Footer */
+    footer {
+        background: #111;
+        color: #ccc;
+        padding: 40px 20px;
+    }
+    
+    .footer-container {
+        display: flex;
+        flex-wrap: wrap; /* Cho phép rớt dòng trên màn hình nhỏ */
+        justify-content: space-between;
+        gap: 2rem;
+        max-width: 1200px;
+        margin: 0 auto;
+    }
+    
+    .footer-col { flex: 1; min-width: 250px; }
+    
+    .footer-col h3 { color: white; margin-bottom: 1rem; }
+    .footer-col ul { list-style: none; padding: 0; }
+    .footer-col ul li { margin-bottom: 0.5rem; }
+    
+    /* Form input */
+    .newsletter-form { display: flex; gap: 10px; }
+    .newsletter-form input { flex: 1; padding: 8px; }
+    .newsletter-form button { padding: 8px 16px; background: #3b82f6; border: none; color: white; }
+</style>
+</head>
+<body>
+    <header><h1>Tiêu đề Website</h1></header>
+    
+    <!-- Dù nội dung main rất ngắn, footer vẫn bị ép xuống đáy -->
+    <main>
+        <h2>Nội dung chính</h2>
+        <p>Phần này có thể rất ngắn...</p>
+    </main>
+    
+    <footer>
+        <div class="footer-container">
+            <div class="footer-col">
+                <h3>Về Dự Án</h3>
+                <p>Phát triển bởi sinh viên Công nghệ Thông tin, Đại học Lạc Hồng. Ứng dụng các công nghệ web hiện đại để thiết kế giao diện chuẩn W3C.</p>
+            </div>
+            <div class="footer-col">
+                <h3>Liên Kết Nhanh</h3>
+                <ul>
+                    <li><a href="#" style="color:#ccc;">Trang chủ</a></li>
+                    <li><a href="#" style="color:#ccc;">Thực hành 1-6</a></li>
+                    <li><a href="#" style="color:#ccc;">Tài liệu AOS</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h3>Đăng Ký Nhận Tin</h3>
+                <form class="newsletter-form">
+                    <input type="email" placeholder="Nhập email...">
+                    <button type="submit">Đăng ký</button>
+                </form>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
